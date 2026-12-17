@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "tsx scripts/dev.js",
+    "build": "tsx scripts/build.js",
+    "build:ssr": "tsx scripts/build-ssr.js",
+    "format": "prettier -w ."
+  },
+  "devDependencies": {
+    "cross-spawn": "^8.0.0",
+    "fs-extra": "^11.4.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16"
+  }
+}
