@@ -26,7 +26,7 @@
     state.users = res.data.data
   }
 
-  loadList()
+  await loadList()
 
   const add = async () => {
     const res = await http.get('/api/client/users/add')

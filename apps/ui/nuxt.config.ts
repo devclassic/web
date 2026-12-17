@@ -8,7 +8,7 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     public: {
-      baseAPI: '',
+      baseApi: 'http://127.0.0.1:2222',
     },
   },
 })
