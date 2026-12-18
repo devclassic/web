@@ -15,6 +15,6 @@
     "knex-node-sqlite": "^0.1.2"
   },
   "devDependencies": {
-    "rolldown": "^1.5.0"
+    "rolldown": "^1.5.1"
   }
 }
