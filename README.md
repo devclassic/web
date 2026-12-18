@@ -6,7 +6,7 @@
 
 ```
 web/
-├── apps/
+├── packages/
 │   ├── server/   # 后端：Fastify + Knex + SQLite，可编译为单文件 exe
 │   └── ui/       # 前端：Nuxt 4 + Vue 3 + Axios
 ├── scripts/      # 根级编排脚本（dev / build / build:ssr）
@@ -28,7 +28,7 @@ web/
 pnpm i
 
 # 配置后端环境变量（可选，默认 HOST=0.0.0.0 PORT=3000）
-cp apps/server/.env.example apps/server/.env
+cp packages/server/.env.example packages/server/.env
 
 pnpm dev
 ```
@@ -49,8 +49,8 @@ pnpm dev
 
 子包脚本：
 
-- `apps/server`：`dev`（tsx watch）、`build`（Rolldown 打包到 `dist-src/`）、`compile`（Deno 编译为 `dist/server` + 复制 `.env`）
-- `apps/ui`：`dev`、`build`、`g`（generate）、`preview`
+- `packages/server`：`dev`（tsx watch）、`build`（Rolldown 打包到 `dist-src/`）、`compile`（Deno 编译为 `dist/server` + 复制 `.env`）
+- `packages/ui`：`dev`、`build`、`g`（generate）、`preview`
 
 ## 构建产物
 

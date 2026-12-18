@@ -5,12 +5,12 @@ fse.removeSync('dist')
 
 spawnSync('pnpm', ['-F', 'server', 'compile'], { stdio: 'inherit' })
 
-fse.copySync('apps/server/dist', 'dist')
+fse.copySync('packages/server/dist', 'dist')
 
-const file = 'apps/ui/nuxt.config.ts'
+const file = 'packages/ui/nuxt.config.ts'
 const content = fse.readFileSync(file, 'utf-8')
 fse.writeFileSync(file, content.replace(/ssr:\s*(true|false)/, 'ssr: false'))
 
 spawnSync('pnpm', ['-F', 'ui', 'g'], { stdio: 'inherit' })
 
-fse.copySync('apps/ui/.output/public', 'dist/public')
+fse.copySync('packages/ui/.output/public', 'dist/public')
