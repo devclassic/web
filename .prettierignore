@@ -1,0 +1,6 @@
+.workbuddy
+.nuxt
+.output
+node_modules
+dist
+dist-src

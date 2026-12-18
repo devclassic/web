@@ -40,12 +40,12 @@ pnpm dev
 
 ## 常用脚本
 
-| 命令 | 说明 |
-| --- | --- |
-| `pnpm dev` | 并行启动 server 与 ui 开发服务 |
-| `pnpm build` | SPA 构建：编译 server，生成 nuxt 静态站点，输出到 `dist/` |
-| `pnpm build:ssr` | SSR 构建：编译 server，生成 nuxt SSR 包，输出到 `dist/` |
-| `pnpm format` | Prettier 格式化全部文件 |
+| 命令             | 说明                                                      |
+| ---------------- | --------------------------------------------------------- |
+| `pnpm dev`       | 并行启动 server 与 ui 开发服务                            |
+| `pnpm build`     | SPA 构建：编译 server，生成 nuxt 静态站点，输出到 `dist/` |
+| `pnpm build:ssr` | SSR 构建：编译 server，生成 nuxt SSR 包，输出到 `dist/`   |
+| `pnpm format`    | Prettier 格式化全部文件                                   |
 
 子包脚本：
 
@@ -61,11 +61,11 @@ pnpm dev
 
 ## 环境变量
 
-| 位置 | 变量 | 默认值 | 说明 |
-| --- | --- | --- | --- |
-| server | `HOST` | `0.0.0.0` | 监听地址 |
-| server | `PORT` | `3000`（示例为 `2222`） | 监听端口 |
-| ui | `NUXT_PUBLIC_BASE_API` | `http://127.0.0.1:2222` | 前端请求的后端地址 |
+| 位置   | 变量                   | 默认值                  | 说明               |
+| ------ | ---------------------- | ----------------------- | ------------------ |
+| server | `HOST`                 | `0.0.0.0`               | 监听地址           |
+| server | `PORT`                 | `3000`（示例为 `2222`） | 监听端口           |
+| ui     | `NUXT_PUBLIC_BASE_API` | `http://127.0.0.1:2222` | 前端请求的后端地址 |
 
 ## 接口约定
 
